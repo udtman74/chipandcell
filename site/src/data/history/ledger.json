@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "records": [
   {
    "code": "000660",
@@ -45732,8 +45732,8 @@
    "flow5_f": -146584,
    "flow5_i": 129174,
    "backfilled": false,
-   "note": null,
-   "note_post": null,
+   "note": "On November 27, 2026, Hana Micron closed at ₩22,850 (+12.29%), remaining down 30.23% over the trailing 20 sessions and 35.72% over 60 sessions. The stock sits at 7.9% of its 52-week range of ₩19,950 to ₩56,800, trading 11.9% below its 20-day moving average of ₩25,942 and 35.8% below its 60-day moving average of ₩35,583. Institutional and foreign flow data were unavailable for the session to verify positioning behind the move.",
+   "note_post": "2026-11-29-hana-micron",
    "verified": null
   },
   {
