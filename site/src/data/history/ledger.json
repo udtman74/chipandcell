@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "records": [
   {
    "code": "000660",
@@ -48462,8 +48462,8 @@
    "flow5_f": -64392,
    "flow5_i": 30342,
    "backfilled": false,
-   "note": null,
-   "note_post": null,
+   "note": "On December 4, 2026, ISC closed at ₩124,300, sitting 6.36% below its 20-day moving average of ₩132,740 and 23.79% below its 60-day moving average of ₩163,103. The price rests at 15.1% of its 52-week range (₩98,200 to ₩271,000), leaving it ₩26,100 above its 52-week low and 54.13% below its high. Over the trailing 20-day window, ISC posted a 1.58% decline against a sector median gain of 5.46%, with session trading flow data unavailable.",
+   "note_post": "2026-12-05-isc",
    "verified": null
   },
   {
