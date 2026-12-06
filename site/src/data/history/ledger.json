@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "records": [
   {
    "code": "000660",
@@ -48582,8 +48582,8 @@
    "flow5_f": 44191,
    "flow5_i": -60176,
    "backfilled": false,
-   "note": null,
-   "note_post": null,
+   "note": "On December 4, 2026, Gaonchips closed at ₩34,700, positioned between its 20-day moving average of ₩33,485 and its 60-day moving average of ₩37,768. The stock experienced an 8.44% single-day drop but held a 24.60% gain over the trailing 20 sessions, with session flow data unavailable. At this level, the equity traded at 14.3% of its 52-week range of ₩27,150 to ₩79,900.",
+   "note_post": "2026-12-06-gaonchips",
    "verified": null
   },
   {
