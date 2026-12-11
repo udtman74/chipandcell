@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "records": [
   {
    "code": "000660",
@@ -42674,7 +42674,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 1167000.0,
+    "trading_days": 20,
+    "return_pct": -4.5
+   }
   },
   {
    "code": "000990",
@@ -42689,7 +42694,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 75000.0,
+    "trading_days": 20,
+    "return_pct": -8.76
+   }
   },
   {
    "code": "003670",
@@ -42704,7 +42714,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 181100.0,
+    "trading_days": 20,
+    "return_pct": 4.56
+   }
   },
   {
    "code": "005070",
@@ -42719,7 +42734,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 34600.0,
+    "trading_days": 20,
+    "return_pct": -2.54
+   }
   },
   {
    "code": "005290",
@@ -42734,7 +42754,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 33050.0,
+    "trading_days": 20,
+    "return_pct": -11.16
+   }
   },
   {
    "code": "005930",
@@ -42749,7 +42774,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 176500.0,
+    "trading_days": 20,
+    "return_pct": -14.73
+   }
   },
   {
    "code": "006400",
@@ -42764,7 +42794,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 453000.0,
+    "trading_days": 20,
+    "return_pct": -5.23
+   }
   },
   {
    "code": "011790",
@@ -42779,7 +42814,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 66800.0,
+    "trading_days": 20,
+    "return_pct": -9.61
+   }
   },
   {
    "code": "020150",
@@ -42794,7 +42834,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 44500.0,
+    "trading_days": 20,
+    "return_pct": 17.72
+   }
   },
   {
    "code": "036930",
@@ -42809,7 +42854,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 138200.0,
+    "trading_days": 20,
+    "return_pct": -20.25
+   }
   },
   {
    "code": "039030",
@@ -42824,7 +42874,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 279000.0,
+    "trading_days": 20,
+    "return_pct": -21.85
+   }
   },
   {
    "code": "042700",
@@ -42839,7 +42894,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 157800.0,
+    "trading_days": 20,
+    "return_pct": -13.06
+   }
   },
   {
    "code": "058470",
@@ -42854,7 +42914,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 50300.0,
+    "trading_days": 20,
+    "return_pct": -2.9
+   }
   },
   {
    "code": "064760",
@@ -42869,7 +42934,12 @@
    "backfilled": false,
    "note": "On November 13, 2026, TCK closed at ₩189,900, marking a 31.69% 5-day rebound but leaving the stock down 20.21% over 20 sessions and at 24.6% of its 52-week range between ₩138,200 and ₩348,500. At this close, the stock remained below both its 20-day moving average of ₩193,335 and its 60-day moving average of ₩238,462. Investor flow breakdown across retail, institutional, and foreign participants was unavailable for the session.",
    "note_post": "2026-11-14-tck",
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 165500.0,
+    "trading_days": 20,
+    "return_pct": -11.78
+   }
   },
   {
    "code": "066970",
@@ -42884,7 +42954,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 76000.0,
+    "trading_days": 20,
+    "return_pct": -4.04
+   }
   },
   {
    "code": "067310",
@@ -42899,7 +42974,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 21450.0,
+    "trading_days": 20,
+    "return_pct": -23.53
+   }
   },
   {
    "code": "086520",
@@ -42914,7 +42994,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 70400.0,
+    "trading_days": 20,
+    "return_pct": -3.16
+   }
   },
   {
    "code": "095340",
@@ -42929,7 +43014,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 106100.0,
+    "trading_days": 20,
+    "return_pct": -30.65
+   }
   },
   {
    "code": "096770",
@@ -42944,7 +43034,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 94700.0,
+    "trading_days": 20,
+    "return_pct": -13.2
+   }
   },
   {
    "code": "121600",
@@ -42959,7 +43054,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 71400.0,
+    "trading_days": 20,
+    "return_pct": -3.25
+   }
   },
   {
    "code": "240810",
@@ -42974,7 +43074,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 66900.0,
+    "trading_days": 20,
+    "return_pct": -14.12
+   }
   },
   {
    "code": "247540",
@@ -42989,7 +43094,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 93500.0,
+    "trading_days": 20,
+    "return_pct": 2.41
+   }
   },
   {
    "code": "278280",
@@ -43004,7 +43114,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 27100.0,
+    "trading_days": 20,
+    "return_pct": -11.73
+   }
   },
   {
    "code": "357780",
@@ -43019,7 +43134,12 @@
    "backfilled": false,
    "note": "On November 13, 2026, Soulbrain closed at ₩299,000, extending a five-day gain of 18.42% to move above its 20-day moving average of ₩294,800. This placed the stock at the 26.9th percentile of its 52-week range of ₩224,500 to ₩501,000 and 10.3% below its 60-day moving average of ₩333,450. Trailing 20-day performance stood at -10.75% versus a -17.64% peer median, with institutional and foreign net flow data unavailable for the session.",
    "note_post": "2026-11-15-soulbrain",
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 228000.0,
+    "trading_days": 20,
+    "return_pct": -23.23
+   }
   },
   {
    "code": "373220",
@@ -43034,7 +43154,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 330000.0,
+    "trading_days": 20,
+    "return_pct": 2.01
+   }
   },
   {
    "code": "399720",
@@ -43049,7 +43174,12 @@
    "backfilled": false,
    "note": "On November 13, 2026, Gaonchips closed limit-up at ₩38,650 (+29.70%), clearing its 20-day moving average of ₩33,210 while remaining just below its 60-day moving average of ₩40,217. This closing price placed the stock at 21.8% of its 52-week range (₩27,150 to ₩79,900), bringing its 20-day return to flat (+0.00%) and 60-day return to -20.80%. Session flows showed domestic institutions net buying 5,162 shares while foreign investors net sold 20,117 shares into the advance.",
    "note_post": "2026-11-13-gaonchips",
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 33450.0,
+    "trading_days": 20,
+    "return_pct": -13.45
+   }
   },
   {
    "code": "403870",
@@ -43064,7 +43194,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-11",
+    "close": 39050.0,
+    "trading_days": 20,
+    "return_pct": -3.34
+   }
   },
   {
    "code": "000660",
@@ -50756,6 +50891,411 @@
    "r20": 3.41,
    "flow5_f": -10471,
    "flow5_i": -913430,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "000660",
+   "date": "2026-12-11",
+   "close": 1167000.0,
+   "pos52": 26.7,
+   "vs_ma20": -1.13,
+   "vs_ma60": -16.28,
+   "r20": -5.35,
+   "flow5_f": -2438151,
+   "flow5_i": -811493,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "000990",
+   "date": "2026-12-11",
+   "close": 75000.0,
+   "pos52": 7.3,
+   "vs_ma20": 2.02,
+   "vs_ma60": -24.02,
+   "r20": -9.31,
+   "flow5_f": -71005,
+   "flow5_i": 106265,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "003670",
+   "date": "2026-12-11",
+   "close": 181100.0,
+   "pos52": 33.9,
+   "vs_ma20": 4.07,
+   "vs_ma60": 3.17,
+   "r20": 3.72,
+   "flow5_f": 36910,
+   "flow5_i": -9001,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "005070",
+   "date": "2026-12-11",
+   "close": 34600.0,
+   "pos52": 17.6,
+   "vs_ma20": 4.01,
+   "vs_ma60": -9.08,
+   "r20": -2.81,
+   "flow5_f": 7200,
+   "flow5_i": -4460,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "005290",
+   "date": "2026-12-11",
+   "close": 33050.0,
+   "pos52": 6.1,
+   "vs_ma20": -4.4,
+   "vs_ma60": -16.45,
+   "r20": -11.51,
+   "flow5_f": 105472,
+   "flow5_i": -344594,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "005930",
+   "date": "2026-12-11",
+   "close": 176500.0,
+   "pos52": 28.4,
+   "vs_ma20": -5.3,
+   "vs_ma60": -19.74,
+   "r20": -15.55,
+   "flow5_f": -7445815,
+   "flow5_i": -3152355,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "006400",
+   "date": "2026-12-11",
+   "close": 453000.0,
+   "pos52": 42.4,
+   "vs_ma20": 1.39,
+   "vs_ma60": -9.26,
+   "r20": -5.63,
+   "flow5_f": 329695,
+   "flow5_i": -350424,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "011790",
+   "date": "2026-12-11",
+   "close": 66800.0,
+   "pos52": 4.4,
+   "vs_ma20": -4.28,
+   "vs_ma60": -17.69,
+   "r20": -9.97,
+   "flow5_f": 308379,
+   "flow5_i": -492615,
+   "backfilled": false,
+   "note": "On December 11, 2026, SKC closed down 9.36% at ₩66,800, placing the stock at 4.4% of its 52-week range (₩61,900 to ₩174,100) and roughly 8% above its 52-week low. The decline broke below the 20-day moving average of ₩69,785 and left the price well underneath the 60-day moving average of ₩81,153. Session flows were characterized by domestic institutions net selling 480,857 shares against foreign net buying of 230,636 shares.",
+   "note_post": "2026-12-11-skc",
+   "verified": null
+  },
+  {
+   "code": "020150",
+   "date": "2026-12-11",
+   "close": 44500.0,
+   "pos52": 37.4,
+   "vs_ma20": 6.63,
+   "vs_ma60": 1.66,
+   "r20": 17.88,
+   "flow5_f": -41627,
+   "flow5_i": 77596,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "036930",
+   "date": "2026-12-11",
+   "close": 138200.0,
+   "pos52": 43.5,
+   "vs_ma20": -8.89,
+   "vs_ma60": -24.75,
+   "r20": -20.67,
+   "flow5_f": -359870,
+   "flow5_i": -329643,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "039030",
+   "date": "2026-12-11",
+   "close": 279000.0,
+   "pos52": 11.2,
+   "vs_ma20": -8.67,
+   "vs_ma60": -28.6,
+   "r20": -22.07,
+   "flow5_f": 44415,
+   "flow5_i": -58738,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "042700",
+   "date": "2026-12-11",
+   "close": 157800.0,
+   "pos52": 14.2,
+   "vs_ma20": -4.16,
+   "vs_ma60": -20.02,
+   "r20": -13.49,
+   "flow5_f": -399651,
+   "flow5_i": -133869,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "058470",
+   "date": "2026-12-11",
+   "close": 50300.0,
+   "pos52": 6.5,
+   "vs_ma20": -0.67,
+   "vs_ma60": -17.76,
+   "r20": -4.19,
+   "flow5_f": -684998,
+   "flow5_i": 708617,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "064760",
+   "date": "2026-12-11",
+   "close": 165500.0,
+   "pos52": 13.0,
+   "vs_ma20": -4.65,
+   "vs_ma60": -22.83,
+   "r20": -12.85,
+   "flow5_f": -8456,
+   "flow5_i": 4094,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "066970",
+   "date": "2026-12-11",
+   "close": 76000.0,
+   "pos52": 7.1,
+   "vs_ma20": 4.73,
+   "vs_ma60": -15.34,
+   "r20": -4.52,
+   "flow5_f": -64230,
+   "flow5_i": 372598,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "067310",
+   "date": "2026-12-11",
+   "close": 21450.0,
+   "pos52": 4.1,
+   "vs_ma20": -7.52,
+   "vs_ma60": -36.39,
+   "r20": -24.34,
+   "flow5_f": 1218531,
+   "flow5_i": -1919387,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "086520",
+   "date": "2026-12-11",
+   "close": 70400.0,
+   "pos52": 8.2,
+   "vs_ma20": 0.11,
+   "vs_ma60": -7.52,
+   "r20": -4.09,
+   "flow5_f": 165307,
+   "flow5_i": -369755,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "095340",
+   "date": "2026-12-11",
+   "close": 106100.0,
+   "pos52": 4.6,
+   "vs_ma20": -16.02,
+   "vs_ma60": -32.46,
+   "r20": -31.01,
+   "flow5_f": 51517,
+   "flow5_i": -176253,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "096770",
+   "date": "2026-12-11",
+   "close": 94700.0,
+   "pos52": 7.0,
+   "vs_ma20": -2.62,
+   "vs_ma60": -24.2,
+   "r20": -13.44,
+   "flow5_f": 76316,
+   "flow5_i": -230828,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "121600",
+   "date": "2026-12-11",
+   "close": 71400.0,
+   "pos52": 67.4,
+   "vs_ma20": 3.35,
+   "vs_ma60": 12.93,
+   "r20": -3.77,
+   "flow5_f": 4086,
+   "flow5_i": -27646,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "240810",
+   "date": "2026-12-11",
+   "close": 66900.0,
+   "pos52": 7.8,
+   "vs_ma20": -4.9,
+   "vs_ma60": -29.48,
+   "r20": -14.89,
+   "flow5_f": -73663,
+   "flow5_i": -178773,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "247540",
+   "date": "2026-12-11",
+   "close": 93500.0,
+   "pos52": 10.6,
+   "vs_ma20": 4.53,
+   "vs_ma60": -4.64,
+   "r20": 1.96,
+   "flow5_f": 212673,
+   "flow5_i": -134877,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "278280",
+   "date": "2026-12-11",
+   "close": 27100.0,
+   "pos52": 1.3,
+   "vs_ma20": -4.4,
+   "vs_ma60": -16.03,
+   "r20": -11.73,
+   "flow5_f": 5910,
+   "flow5_i": -26447,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "357780",
+   "date": "2026-12-11",
+   "close": 228000.0,
+   "pos52": 1.3,
+   "vs_ma20": -9.97,
+   "vs_ma60": -25.73,
+   "r20": -23.75,
+   "flow5_f": 95741,
+   "flow5_i": -130038,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "373220",
+   "date": "2026-12-11",
+   "close": 330000.0,
+   "pos52": 19.3,
+   "vs_ma20": 5.02,
+   "vs_ma60": -5.96,
+   "r20": 1.69,
+   "flow5_f": 66254,
+   "flow5_i": 58858,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "399720",
+   "date": "2026-12-11",
+   "close": 33450.0,
+   "pos52": 11.9,
+   "vs_ma20": -2.69,
+   "vs_ma60": -9.97,
+   "r20": -13.45,
+   "flow5_f": 194652,
+   "flow5_i": -395980,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "403870",
+   "date": "2026-12-11",
+   "close": 39050.0,
+   "pos52": 19.7,
+   "vs_ma20": -2.62,
+   "vs_ma60": -17.55,
+   "r20": -4.87,
+   "flow5_f": -12111,
+   "flow5_i": -765029,
    "backfilled": false,
    "note": null,
    "note_post": null,
