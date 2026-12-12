@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "records": [
   {
    "code": "000660",
@@ -51042,8 +51042,8 @@
    "flow5_f": -359870,
    "flow5_i": -329643,
    "backfilled": false,
-   "note": null,
-   "note_post": null,
+   "note": "On December 11, 2026, Jusung Engineering closed at ₩141,800, marking a 20-day decline of 18.60% that lagged its domestic semiconductor peer median by nearly 680 basis points. At this level, the stock traded 6.6% below its 20-day moving average of ₩151,865 and 22.8% below its 60-day moving average of ₩183,715. This positioning places the shares at the 44.9th percentile of their 52-week trading corridor of ₩26,850 to ₩283,000.",
+   "note_post": "2026-12-12-jusung-engineering",
    "verified": null
   },
   {
