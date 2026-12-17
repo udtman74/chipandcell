@@ -1,27 +1,27 @@
 {
- "asof": "2026-12-16",
+ "asof": "2026-12-17",
  "sectors": {
   "semiconductor": {
    "label": "Semiconductor",
-   "median_r20": -2.06,
-   "advancers": 15,
-   "decliners": 0,
+   "median_r20": 0.27,
+   "advancers": 14,
+   "decliners": 1,
    "top": [
-    "403870",
+    "000990",
     "058470",
-    "000990"
+    "042700"
    ],
    "bottom": [
-    "039030",
+    "357780",
     "005930",
     "095340"
    ]
   },
   "battery": {
    "label": "Battery",
-   "median_r20": 10.72,
-   "advancers": 10,
-   "decliners": 2,
+   "median_r20": 11.28,
+   "advancers": 3,
+   "decliners": 9,
    "top": [
     "020150",
     "121600",
