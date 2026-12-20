@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "records": [
   {
    "code": "000660",
@@ -53667,8 +53667,8 @@
    "flow5_f": 79980,
    "flow5_i": -5040,
    "backfilled": false,
-   "note": null,
-   "note_post": null,
+   "note": "Dongjin Semichem closed at ₩35,300, placing the stock at 12.5% of its 52-week range (₩30,900 to ₩66,000) following a 10.49% 20-day advance and a 17.33% 60-day decline. At this level, the shares trade above the rising 20-day moving average of ₩34,822 but remain 9.59% below the downward-sloping 60-day moving average of ₩39,044. Institutional and foreign flow data was unavailable at the close, with the stock's 20-day return closely tracking the domestic semiconductor peer group median gain of 11.27%.",
+   "note_post": "2026-12-20-dongjin-semichem",
    "verified": null
   },
   {
