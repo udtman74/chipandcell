@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "records": [
   {
    "code": "000660",
@@ -55917,8 +55917,8 @@
    "flow5_f": -8610,
    "flow5_i": 21010,
    "backfilled": false,
-   "note": null,
-   "note_post": null,
+   "note": "On December 24, 2026, EO Technics closed at ₩294,000, sitting at 15.2% of its 52-week range (₩237,000 to ₩612,000) following a 41.43% decline over the trailing 60 trading days. The stock traded 3.6% below its 20-day moving average (₩305,050) and 19.5% below its 60-day moving average (₩365,167), with a 20-day return of +2.80% compared to the peer median of +10.76%. Session flows showed foreign investors net buying 10,620 shares and domestic institutions net buying 1,576 shares.",
+   "note_post": "2026-12-25-eo-technics",
    "verified": null
   },
   {
