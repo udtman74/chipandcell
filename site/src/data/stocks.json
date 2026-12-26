@@ -17,11 +17,7 @@
    "name_en": "Samsung Electronics",
    "name_kr": "삼성전자",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": -520470,
-    "inst_net": 3004961,
-    "individual_net": -2521430
-   }
+   "flow": null
   },
   "000660": {
    "close": 1175000.0,
@@ -39,11 +35,7 @@
    "name_en": "SK Hynix",
    "name_kr": "SK하이닉스",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": -125529,
-    "inst_net": 386821,
-    "individual_net": -255937
-   }
+   "flow": null
   },
   "042700": {
    "close": 164600.0,
@@ -61,11 +53,7 @@
    "name_en": "Hanmi Semiconductor",
    "name_kr": "한미반도체",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": -65630,
-    "inst_net": -29710,
-    "individual_net": 94818
-   }
+   "flow": null
   },
   "403870": {
    "close": 42000.0,
@@ -83,11 +71,7 @@
    "name_en": "HPSP",
    "name_kr": "HPSP",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": -62848,
-    "inst_net": 32047,
-    "individual_net": -13218
-   }
+   "flow": null
   },
   "039030": {
    "close": 294000.0,
@@ -105,11 +89,7 @@
    "name_en": "EO Technics",
    "name_kr": "이오테크닉스",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": 10620,
-    "inst_net": 1576,
-    "individual_net": -11549
-   }
+   "flow": null
   },
   "058470": {
    "close": 52500.0,
@@ -127,11 +107,7 @@
    "name_en": "Leeno Industrial",
    "name_kr": "리노공업",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": 12797,
-    "inst_net": -22381,
-    "individual_net": 4709
-   }
+   "flow": null
   },
   "240810": {
    "close": 69700.0,
@@ -149,11 +125,7 @@
    "name_en": "Wonik IPS",
    "name_kr": "원익IPS",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": 4868,
-    "inst_net": -1822,
-    "individual_net": -4677
-   }
+   "flow": null
   },
   "036930": {
    "close": 141500.0,
@@ -171,11 +143,7 @@
    "name_en": "Jusung Engineering",
    "name_kr": "주성엔지니어링",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": 41342,
-    "inst_net": 13271,
-    "individual_net": -54605
-   }
+   "flow": null
   },
   "000990": {
    "close": 75800.0,
@@ -193,11 +161,7 @@
    "name_en": "DB HiTek",
    "name_kr": "DB하이텍",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": 20401,
-    "inst_net": 17783,
-    "individual_net": -36079
-   }
+   "flow": null
   },
   "357780": {
    "close": 231500.0,
@@ -215,11 +179,7 @@
    "name_en": "Soulbrain",
    "name_kr": "솔브레인",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": 1255,
-    "inst_net": -5873,
-    "individual_net": 4515
-   }
+   "flow": null
   },
   "005290": {
    "close": 33650.0,
@@ -237,11 +197,7 @@
    "name_en": "Dongjin Semichem",
    "name_kr": "동진쎄미켐",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": 15455,
-    "inst_net": -44967,
-    "individual_net": 29120
-   }
+   "flow": null
   },
   "064760": {
    "close": 176000.0,
@@ -259,11 +215,7 @@
    "name_en": "TCK",
    "name_kr": "티씨케이",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": 12666,
-    "inst_net": -13319,
-    "individual_net": 653
-   }
+   "flow": null
   },
   "067310": {
    "close": 22850.0,
@@ -281,11 +233,7 @@
    "name_en": "Hana Micron",
    "name_kr": "하나마이크론",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": -72417,
-    "inst_net": -9476,
-    "individual_net": 78368
-   }
+   "flow": null
   },
   "095340": {
    "close": 109700.0,
@@ -303,11 +251,7 @@
    "name_en": "ISC",
    "name_kr": "ISC",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": -5244,
-    "inst_net": -9815,
-    "individual_net": 14971
-   }
+   "flow": null
   },
   "399720": {
    "close": 34500.0,
@@ -325,11 +269,7 @@
    "name_en": "Gaonchips",
    "name_kr": "가온칩스",
    "sector": "semiconductor",
-   "flow": {
-    "foreign_net": -13418,
-    "inst_net": 44,
-    "individual_net": 14358
-   }
+   "flow": null
   },
   "373220": {
    "close": 338000.0,
@@ -347,11 +287,7 @@
    "name_en": "LG Energy Solution",
    "name_kr": "LG에너지솔루션",
    "sector": "battery",
-   "flow": {
-    "foreign_net": 37157,
-    "inst_net": -67112,
-    "individual_net": 29933
-   }
+   "flow": null
   },
   "006400": {
    "close": 427000.0,
@@ -369,11 +305,7 @@
    "name_en": "Samsung SDI",
    "name_kr": "삼성SDI",
    "sector": "battery",
-   "flow": {
-    "foreign_net": 74369,
-    "inst_net": -105101,
-    "individual_net": 33640
-   }
+   "flow": null
   },
   "096770": {
    "close": 92500.0,
@@ -391,11 +323,7 @@
    "name_en": "SK Innovation",
    "name_kr": "SK이노베이션",
    "sector": "battery",
-   "flow": {
-    "foreign_net": -42350,
-    "inst_net": -71349,
-    "individual_net": 105822
-   }
+   "flow": null
   },
   "247540": {
    "close": 94300.0,
@@ -413,11 +341,7 @@
    "name_en": "EcoPro BM",
    "name_kr": "에코프로비엠",
    "sector": "battery",
-   "flow": {
-    "foreign_net": 26007,
-    "inst_net": -46147,
-    "individual_net": 20239
-   }
+   "flow": null
   },
   "086520": {
    "close": 68100.0,
@@ -435,11 +359,7 @@
    "name_en": "EcoPro",
    "name_kr": "에코프로",
    "sector": "battery",
-   "flow": {
-    "foreign_net": -67235,
-    "inst_net": -104784,
-    "individual_net": 170894
-   }
+   "flow": null
   },
   "003670": {
    "close": 168600.0,
@@ -457,11 +377,7 @@
    "name_en": "POSCO Future M",
    "name_kr": "포스코퓨처엠",
    "sector": "battery",
-   "flow": {
-    "foreign_net": 22861,
-    "inst_net": -96933,
-    "individual_net": 75170
-   }
+   "flow": null
   },
   "066970": {
    "close": 67000.0,
@@ -479,11 +395,7 @@
    "name_en": "L&F",
    "name_kr": "엘앤에프",
    "sector": "battery",
-   "flow": {
-    "foreign_net": -34313,
-    "inst_net": -77817,
-    "individual_net": 113398
-   }
+   "flow": null
   },
   "005070": {
    "close": 33200.0,
@@ -501,11 +413,7 @@
    "name_en": "Cosmo AM&T",
    "name_kr": "코스모신소재",
    "sector": "battery",
-   "flow": {
-    "foreign_net": 13426,
-    "inst_net": -11947,
-    "individual_net": -2844
-   }
+   "flow": null
   },
   "011790": {
    "close": 66200.0,
@@ -523,11 +431,7 @@
    "name_en": "SKC",
    "name_kr": "SKC",
    "sector": "battery",
-   "flow": {
-    "foreign_net": 20529,
-    "inst_net": -36248,
-    "individual_net": 16970
-   }
+   "flow": null
   },
   "020150": {
    "close": 44450.0,
@@ -545,11 +449,7 @@
    "name_en": "Lotte Energy Materials",
    "name_kr": "롯데에너지머티리얼즈",
    "sector": "battery",
-   "flow": {
-    "foreign_net": 16383,
-    "inst_net": -14106,
-    "individual_net": -2290
-   }
+   "flow": null
   },
   "121600": {
    "close": 78800.0,
@@ -567,11 +467,7 @@
    "name_en": "Nano Materials",
    "name_kr": "나노신소재",
    "sector": "battery",
-   "flow": {
-    "foreign_net": 164,
-    "inst_net": -8020,
-    "individual_net": 5810
-   }
+   "flow": null
   },
   "278280": {
    "close": 24500.0,
@@ -589,11 +485,7 @@
    "name_en": "Chunbo",
    "name_kr": "천보",
    "sector": "battery",
-   "flow": {
-    "foreign_net": -976,
-    "inst_net": -10342,
-    "individual_net": 11276
-   }
+   "flow": null
   }
  }
 }

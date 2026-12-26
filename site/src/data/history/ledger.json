@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "records": [
   {
    "code": "000660",
@@ -55857,8 +55857,8 @@
    "flow5_f": -9617,
    "flow5_i": -629560,
    "backfilled": false,
-   "note": null,
-   "note_post": null,
+   "note": "On December 24, Samsung SDI closed at ₩427,000, marking a 5-day return of -11.32% and a 20-day return of +1.43% against a domestic battery peer median of +4.93%. The close positioned the stock 7.9% below its 20-day moving average of ₩463,675 and 12.6% below its 60-day moving average of ₩488,525. At this price, the stock was trading at 36.6% of its 52-week range between ₩262,500 and ₩712,000.",
+   "note_post": "2026-12-26-samsung-sdi",
    "verified": null
   },
   {
