@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "records": [
   {
    "code": "000660",
@@ -55887,8 +55887,8 @@
    "flow5_f": -36914,
    "flow5_i": -122226,
    "backfilled": false,
-   "note": null,
-   "note_post": null,
+   "note": "Lotte Energy Materials closed at ₩44,450 on December 24, 2026, following a 9.93% five-day decline that placed the price below both its 20-day moving average (₩45,895) and 60-day moving average (₩44,770). At this close, the stock stood at 37.3% of its 52-week range of ₩24,200 to ₩78,500, sitting approximately 43% below its annual high. The shares maintained a 20-day gain of 7.37% versus the domestic peer group median of 4.93%, with daily foreign and institutional flow data unavailable at the session close.",
+   "note_post": "2026-12-27-lotte-energy-materials",
    "verified": null
   },
   {
