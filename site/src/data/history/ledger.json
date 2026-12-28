@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "records": [
   {
    "code": "000660",
@@ -48074,7 +48074,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 1122000.0,
+    "trading_days": 20,
+    "return_pct": 0.9
+   }
   },
   {
    "code": "000990",
@@ -48089,7 +48094,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 72700.0,
+    "trading_days": 20,
+    "return_pct": 2.97
+   }
   },
   {
    "code": "003670",
@@ -48104,7 +48114,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 168600.0,
+    "trading_days": 20,
+    "return_pct": -3.05
+   }
   },
   {
    "code": "005070",
@@ -48119,7 +48134,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 32200.0,
+    "trading_days": 20,
+    "return_pct": -2.57
+   }
   },
   {
    "code": "005290",
@@ -48134,7 +48154,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 32700.0,
+    "trading_days": 20,
+    "return_pct": -5.08
+   }
   },
   {
    "code": "005930",
@@ -48149,7 +48174,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 179200.0,
+    "trading_days": 20,
+    "return_pct": -0.28
+   }
   },
   {
    "code": "006400",
@@ -48164,7 +48194,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 419500.0,
+    "trading_days": 20,
+    "return_pct": -7.09
+   }
   },
   {
    "code": "011790",
@@ -48179,7 +48214,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 64700.0,
+    "trading_days": 20,
+    "return_pct": -4.71
+   }
   },
   {
    "code": "020150",
@@ -48194,7 +48234,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 45350.0,
+    "trading_days": 20,
+    "return_pct": 6.58
+   }
   },
   {
    "code": "036930",
@@ -48209,7 +48254,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 135700.0,
+    "trading_days": 20,
+    "return_pct": -13.4
+   }
   },
   {
    "code": "039030",
@@ -48224,7 +48274,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 289000.0,
+    "trading_days": 20,
+    "return_pct": -5.4
+   }
   },
   {
    "code": "042700",
@@ -48239,7 +48294,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 157000.0,
+    "trading_days": 20,
+    "return_pct": -2.36
+   }
   },
   {
    "code": "058470",
@@ -48254,7 +48314,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 51300.0,
+    "trading_days": 20,
+    "return_pct": -1.72
+   }
   },
   {
    "code": "064760",
@@ -48269,7 +48334,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 173000.0,
+    "trading_days": 20,
+    "return_pct": -1.98
+   }
   },
   {
    "code": "066970",
@@ -48284,7 +48354,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 66600.0,
+    "trading_days": 20,
+    "return_pct": -9.26
+   }
   },
   {
    "code": "067310",
@@ -48299,7 +48374,12 @@
    "backfilled": false,
    "note": "On November 27, 2026, Hana Micron closed at ₩22,850 (+12.29%), remaining down 30.23% over the trailing 20 sessions and 35.72% over 60 sessions. The stock sits at 7.9% of its 52-week range of ₩19,950 to ₩56,800, trading 11.9% below its 20-day moving average of ₩25,942 and 35.8% below its 60-day moving average of ₩35,583. Institutional and foreign flow data were unavailable for the session to verify positioning behind the move.",
    "note_post": "2026-11-29-hana-micron",
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 22200.0,
+    "trading_days": 20,
+    "return_pct": -2.42
+   }
   },
   {
    "code": "086520",
@@ -48314,7 +48394,12 @@
    "backfilled": false,
    "note": "On November 27, 2026, EcoPro closed at ₩73,400, clearing its 20-day moving average of ₩69,025 while remaining below its 60-day moving average of ₩77,847. The closing price placed the stock at 10.6% of its 52-week range (₩60,100 to ₩185,000), bringing its trailing 20-day return to +3.67% and 60-day return to -19.61%. Breakdown of trading flows between foreign institutional and domestic retail participants was unavailable for the session.",
    "note_post": "2026-11-28-ecopro",
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 67900.0,
+    "trading_days": 20,
+    "return_pct": -7.11
+   }
   },
   {
    "code": "095340",
@@ -48329,7 +48414,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 105900.0,
+    "trading_days": 20,
+    "return_pct": -15.82
+   }
   },
   {
    "code": "096770",
@@ -48344,7 +48434,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 92300.0,
+    "trading_days": 20,
+    "return_pct": -4.05
+   }
   },
   {
    "code": "121600",
@@ -48359,7 +48454,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 87900.0,
+    "trading_days": 20,
+    "return_pct": 26.29
+   }
   },
   {
    "code": "240810",
@@ -48374,7 +48474,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 68400.0,
+    "trading_days": 20,
+    "return_pct": -1.72
+   }
   },
   {
    "code": "247540",
@@ -48389,7 +48494,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 96300.0,
+    "trading_days": 20,
+    "return_pct": 4.79
+   }
   },
   {
    "code": "278280",
@@ -48404,7 +48514,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 24950.0,
+    "trading_days": 20,
+    "return_pct": -16.42
+   }
   },
   {
    "code": "357780",
@@ -48419,7 +48534,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 226000.0,
+    "trading_days": 20,
+    "return_pct": -15.2
+   }
   },
   {
    "code": "373220",
@@ -48434,7 +48554,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 340500.0,
+    "trading_days": 20,
+    "return_pct": 7.92
+   }
   },
   {
    "code": "399720",
@@ -48449,7 +48574,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 33150.0,
+    "trading_days": 20,
+    "return_pct": 2.31
+   }
   },
   {
    "code": "403870",
@@ -48464,7 +48594,12 @@
    "backfilled": false,
    "note": null,
    "note_post": null,
-   "verified": null
+   "verified": {
+    "date": "2026-12-28",
+    "close": 40400.0,
+    "trading_days": 20,
+    "return_pct": -0.98
+   }
   },
   {
    "code": "000660",
@@ -56156,6 +56291,411 @@
    "r20": 11.27,
    "flow5_f": -160596,
    "flow5_i": -72034,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "000660",
+   "date": "2026-12-28",
+   "close": 1122000.0,
+   "pos52": 24.8,
+   "vs_ma20": -8.23,
+   "vs_ma60": -13.19,
+   "r20": 0.99,
+   "flow5_f": 39433,
+   "flow5_i": 1350152,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "000990",
+   "date": "2026-12-28",
+   "close": 72700.0,
+   "pos52": 5.8,
+   "vs_ma20": -5.85,
+   "vs_ma60": -19.24,
+   "r20": 2.83,
+   "flow5_f": 103345,
+   "flow5_i": -53200,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "003670",
+   "date": "2026-12-28",
+   "close": 168600.0,
+   "pos52": 26.7,
+   "vs_ma20": -6.98,
+   "vs_ma60": -3.55,
+   "r20": -3.21,
+   "flow5_f": 36905,
+   "flow5_i": -349400,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "005070",
+   "date": "2026-12-28",
+   "close": 32200.0,
+   "pos52": 11.2,
+   "vs_ma20": -7.95,
+   "vs_ma60": -12.63,
+   "r20": -3.01,
+   "flow5_f": 18096,
+   "flow5_i": -60985,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "005290",
+   "date": "2026-12-28",
+   "close": 32700.0,
+   "pos52": 5.1,
+   "vs_ma20": -7.14,
+   "vs_ma60": -14.04,
+   "r20": -5.63,
+   "flow5_f": -75977,
+   "flow5_i": -74546,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "005930",
+   "date": "2026-12-28",
+   "close": 179200.0,
+   "pos52": 29.4,
+   "vs_ma20": -2.6,
+   "vs_ma60": -12.69,
+   "r20": -0.17,
+   "flow5_f": -3122100,
+   "flow5_i": 10883931,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "006400",
+   "date": "2026-12-28",
+   "close": 419500.0,
+   "pos52": 34.9,
+   "vs_ma20": -9.2,
+   "vs_ma60": -13.85,
+   "r20": -7.29,
+   "flow5_f": 38123,
+   "flow5_i": -650962,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "011790",
+   "date": "2026-12-28",
+   "close": 64700.0,
+   "pos52": 2.5,
+   "vs_ma20": -7.56,
+   "vs_ma60": -16.51,
+   "r20": -4.85,
+   "flow5_f": 7980,
+   "flow5_i": -85682,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "020150",
+   "date": "2026-12-28",
+   "close": 45350.0,
+   "pos52": 39.0,
+   "vs_ma20": -1.48,
+   "vs_ma60": 1.17,
+   "r20": 6.46,
+   "flow5_f": -13400,
+   "flow5_i": -59868,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "036930",
+   "date": "2026-12-28",
+   "close": 135700.0,
+   "pos52": 42.5,
+   "vs_ma20": -10.51,
+   "vs_ma60": -21.66,
+   "r20": -13.35,
+   "flow5_f": -103664,
+   "flow5_i": -70439,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "039030",
+   "date": "2026-12-28",
+   "close": 289000.0,
+   "pos52": 13.9,
+   "vs_ma20": -4.98,
+   "vs_ma60": -20.03,
+   "r20": -5.86,
+   "flow5_f": 17378,
+   "flow5_i": 6227,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "042700",
+   "date": "2026-12-28",
+   "close": 157000.0,
+   "pos52": 13.9,
+   "vs_ma20": -7.61,
+   "vs_ma60": -15.54,
+   "r20": -2.36,
+   "flow5_f": -133742,
+   "flow5_i": -147110,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "058470",
+   "date": "2026-12-28",
+   "close": 51300.0,
+   "pos52": 7.7,
+   "vs_ma20": -3.79,
+   "vs_ma60": -11.93,
+   "r20": -1.91,
+   "flow5_f": 90526,
+   "flow5_i": -48103,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "064760",
+   "date": "2026-12-28",
+   "close": 173000.0,
+   "pos52": 16.5,
+   "vs_ma20": -2.25,
+   "vs_ma60": -12.37,
+   "r20": -1.59,
+   "flow5_f": 42229,
+   "flow5_i": -35475,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "066970",
+   "date": "2026-12-28",
+   "close": 66600.0,
+   "pos52": 0.7,
+   "vs_ma20": -9.0,
+   "vs_ma60": -19.95,
+   "r20": -9.51,
+   "flow5_f": -77824,
+   "flow5_i": -155325,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "067310",
+   "date": "2026-12-28",
+   "close": 22200.0,
+   "pos52": 6.1,
+   "vs_ma20": -6.18,
+   "vs_ma60": -27.4,
+   "r20": -2.84,
+   "flow5_f": -330880,
+   "flow5_i": 562,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "086520",
+   "date": "2026-12-28",
+   "close": 67900.0,
+   "pos52": 6.2,
+   "vs_ma20": -6.04,
+   "vs_ma60": -8.83,
+   "r20": -7.49,
+   "flow5_f": 32889,
+   "flow5_i": -143086,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "095340",
+   "date": "2026-12-28",
+   "close": 105900.0,
+   "pos52": 4.5,
+   "vs_ma20": -11.41,
+   "vs_ma60": -25.92,
+   "r20": -16.22,
+   "flow5_f": -19788,
+   "flow5_i": -83187,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "096770",
+   "date": "2026-12-28",
+   "close": 92300.0,
+   "pos52": 3.8,
+   "vs_ma20": -3.05,
+   "vs_ma60": -20.69,
+   "r20": -4.35,
+   "flow5_f": -21912,
+   "flow5_i": -86117,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "121600",
+   "date": "2026-12-28",
+   "close": 87900.0,
+   "pos52": 98.3,
+   "vs_ma20": 12.88,
+   "vs_ma60": 29.09,
+   "r20": 25.57,
+   "flow5_f": 38817,
+   "flow5_i": 93008,
+   "backfilled": false,
+   "note": "On December 28, 2026, Advanced Nano Products closed at ₩87,900, placing it at 98.3% of its 52-week range (₩35,350 to ₩88,800) and 12.88% above its 20-day moving average of ₩77,870. The 11.55% single-session rise was accompanied by net buying of 115,901 shares by domestic institutions and 57,447 shares by foreign investors. This move brought the stock's 20-day return to 25.57%, compared to a domestic peer median return of -3.16% over the same period.",
+   "note_post": "2026-12-28-nano-materials",
+   "verified": null
+  },
+  {
+   "code": "240810",
+   "date": "2026-12-28",
+   "close": 68400.0,
+   "pos52": 9.0,
+   "vs_ma20": -5.35,
+   "vs_ma60": -20.54,
+   "r20": -1.87,
+   "flow5_f": 305,
+   "flow5_i": -95673,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "247540",
+   "date": "2026-12-28",
+   "close": 96300.0,
+   "pos52": 12.3,
+   "vs_ma20": 0.51,
+   "vs_ma60": -0.34,
+   "r20": 4.79,
+   "flow5_f": 21148,
+   "flow5_i": -9292,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "278280",
+   "date": "2026-12-28",
+   "close": 24950.0,
+   "pos52": 1.0,
+   "vs_ma20": -9.59,
+   "vs_ma60": -18.79,
+   "r20": -16.42,
+   "flow5_f": -39802,
+   "flow5_i": -17687,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "357780",
+   "date": "2026-12-28",
+   "close": 226000.0,
+   "pos52": 0.5,
+   "vs_ma20": -7.91,
+   "vs_ma60": -21.39,
+   "r20": -14.72,
+   "flow5_f": 1529,
+   "flow5_i": -23680,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "373220",
+   "date": "2026-12-28",
+   "close": 340500.0,
+   "pos52": 24.8,
+   "vs_ma20": 1.27,
+   "vs_ma60": -2.51,
+   "r20": 7.75,
+   "flow5_f": 49543,
+   "flow5_i": -30940,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "399720",
+   "date": "2026-12-28",
+   "close": 33150.0,
+   "pos52": 11.4,
+   "vs_ma20": -6.72,
+   "vs_ma60": -7.49,
+   "r20": 1.69,
+   "flow5_f": -18133,
+   "flow5_i": -920,
+   "backfilled": false,
+   "note": null,
+   "note_post": null,
+   "verified": null
+  },
+  {
+   "code": "403870",
+   "date": "2026-12-28",
+   "close": 40400.0,
+   "pos52": 22.1,
+   "vs_ma20": -3.81,
+   "vs_ma60": -10.4,
+   "r20": -1.22,
+   "flow5_f": -31525,
+   "flow5_i": -130440,
    "backfilled": false,
    "note": null,
    "note_post": null,
